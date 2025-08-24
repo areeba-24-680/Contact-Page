@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="icon.png" alt="business">
+        <h1>Interested in our business pricing?</h1>
+        <p>Fill out the form to view details and we'll contact you as soon as possible.</p>
+  <form>
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" placeholder="Ethan Johnson" required>
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" placeholder="ethan@johnson.com" required>
+    <label for="size">Company Size</label>
+<select id="size" name="company_size">
+<option value="" disabled selected>-- Select Company Size --</option>
+<option value="50-100">50 - 100 Employees</option>
+<option value="101-200">101 - 200 Employees</option>
+<option value="201-500">201 - 500 Employees</option>
+<option value="500+">500+ Employees</option>
+  </select>
+<label for="subject">Subject</label>
+<select id="subject" name="subject">
+ <option value="" disabled selected>-- Select Subject --</option>
+<option value="landing">Building Landing Pages</option>
+<option value="frontend">Frontend</option>
+<option value="backend">Backend</option>
+<option value="graphics">Graphics</option>
+</select>
+<label for="message">Message</label>
+<textarea name="message" id="message" cols="40" rows="10" placeholder="50-100 employees"></textarea>
+<button type="submit">Contact Sales</button>
+</form>
+    </div>
+</body>
+</html>
